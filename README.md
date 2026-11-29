@@ -1,200 +1,216 @@
-<!--
-  Prince Kumar Gupta — GitHub Profile README
+<div align="center">
 
-  Before publishing:
-  1. Replace YOUR_EMAIL if you want to use a different public contact email.
-  2. Confirm the LinkedIn URL below opens your profile.
-  3. Add your own gameplay screenshots to assets/ and uncomment the image lines.
-  4. Keep project links public only when the repositories are ready to share.
--->
+<img src="assets/backgrounds/hero.png" alt="Prince Kumar Gupta — Dark Fantasy & Unity Hero Banner" width="100%" />
+
+</div>
+
+<table>
+  <tr>
+    <td width="185" align="center" valign="middle">
+      <img src="assets/icons/avatar.png" width="152" alt="Prince Kumar Gupta — Unity Game Developer Avatar" />
+    </td>
+    <td valign="middle">
+      <h1>PRINCE KUMAR GUPTA <code>&lt;/&gt;</code></h1>
+      <h3><img src="assets/icons/gamepad.svg" width="20" alt="Gamepad icon" /> Unity Game Developer &nbsp;|&nbsp; C# Programmer</h3>
+      <p><i>Build &middot; Play &middot; Inspire &nbsp;|&nbsp; Dream it. Develop it. Play it.</i></p>
+      <p>
+        Unity Game Developer with experience building immersive 2D and 3D games using Unity and C#. Passionate about gameplay programming, AI systems, combat mechanics, and interactive experiences.
+      </p>
+      <p>
+        <a href="https://github.com/princekr77"><img src="https://img.shields.io/badge/GitHub-071428?style=for-the-badge&logo=github&logoColor=white" alt="GitHub — princekr77" /></a>
+        <a href="https://www.linkedin.com/in/prince-gupta-b98189330/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn — Prince Kumar Gupta" /></a>
+        <a href="https://gamedevprince.itch.io/the-silent-city"><img src="https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="itch.io — The Silent City" /></a>
+        <a href="mailto:princekr2927@gmail.com"><img src="https://img.shields.io/badge/Email-4F46E5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email — princekr2927@gmail.com" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 👤 PLAYER PROFILE
+
+<img src="assets/backgrounds/player-profile.png" alt="Player Profile HUD Frame" width="100%" />
+
+<table>
+  <tr>
+    <td width="25%" align="center" valign="top">
+      <strong>🎓 Education</strong><br />
+      B.Tech CSE
+    </td>
+    <td width="25%" align="center" valign="top">
+      <strong>💻 Specialization</strong><br />
+      Unity / C#
+    </td>
+    <td width="25%" align="center" valign="top">
+      <strong>🎯 Current Focus</strong><br />
+      Game Development
+    </td>
+    <td width="25%" align="center" valign="top">
+      <strong><img src="assets/icons/status-online.svg" width="12" alt="Online status indicator" /> Status</strong><br />
+      Available to Collaborate
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🛠️ TECH ARSENAL
+
+<img src="assets/backgrounds/tech-arsenal.png" alt="Tech Arsenal HUD Frame" width="100%" />
 
 <div align="center">
 
-<img src="assets/banner.png" alt="Prince Kumar Gupta — Unity Game Developer" width="100%" />
+### Engine, IDE & Languages
+![Unity](https://img.shields.io/badge/Unity-071428?style=for-the-badge&logo=unity&logoColor=38D9FF)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-6D28D9?style=for-the-badge&logo=visualstudio&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-1E3A8A?style=for-the-badge&logo=c&logoColor=white)
 
-# PRINCE KUMAR GUPTA
+### Gameplay Systems & Core Tech
+![AI](https://img.shields.io/badge/AI-0E7490?style=flat-square&logoColor=white)
+![NPCs](https://img.shields.io/badge/NPCs-0284C7?style=flat-square&logoColor=white)
+![Game Mechanics](https://img.shields.io/badge/Game_Mechanics-1D4ED8?style=flat-square&logoColor=white)
+![Animation](https://img.shields.io/badge/Animation-6D28D9?style=flat-square&logoColor=white)
+![Physics](https://img.shields.io/badge/Physics-0369A1?style=flat-square&logoColor=white)
+![AR/VR](https://img.shields.io/badge/AR%2FVR-7C3AED?style=flat-square&logoColor=white)
 
-### Unity Game Developer | C# Programmer
-
-**Building immersive 2D & 3D game experiences with Unity.**
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/princekr77)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prince-gupta-b98189330/)
-[![Itch.io](https://img.shields.io/badge/Itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://gamedevprince.itch.io/the-silent-city)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:princekr2927@gmail.com)
+### Version Control
+![Git](https://img.shields.io/badge/Git-071428?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-071428?style=flat-square&logo=github&logoColor=white)
 
 </div>
 
 ---
 
-## 🎮 PLAYER PROFILE
+## ⭐ FEATURED PROJECTS
+
+<img src="assets/backgrounds/featured-projects.png" alt="Featured Projects HUD Frame" width="100%" />
 
 <table>
-<tr>
-<td width="180" align="center" valign="middle">
-<img src="https://github.com/princekr77.png" width="145" alt="Prince Kumar Gupta GitHub profile picture" />
-</td>
-<td valign="middle">
-
-**Class:** Unity Game Developer  
-**Primary Language:** C#  
-**Game Development:** Unity 2D / 3D  
-**Platforms:** Android · Windows · macOS · Linux · WebGL  
-**Focus Areas:** Gameplay Systems · AI State Machines · Physics-Based Combat · UI Systems  
-**Current Quest:** Creating engaging gameplay experiences and expanding my game development skills
-
-</td>
-</tr>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://gamedevprince.itch.io/the-silent-city">
+        <img src="assets/projects/silent-city.png" width="100%" alt="The Silent City: Echo Run — Frozen futuristic city" />
+      </a>
+      <br /><br />
+      <strong>▶ <a href="https://gamedevprince.itch.io/the-silent-city">The Silent City: Echo Run</a></strong> &nbsp; <img src="https://img.shields.io/badge/Featured-0284C7?style=flat-square" alt="Featured" />
+      <br /><br />
+      3D Android endless runner featuring smooth lane movement, Cinemachine camera flow, story-driven progression, and Android deployment.
+      <br /><br />
+      <code>Unity</code> &middot; <code>C#</code> &middot; <code>Android</code>
+      <br /><br />
+      <a href="https://gamedevprince.itch.io/the-silent-city"><img src="https://img.shields.io/badge/Play_on_itch.io-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white" alt="Play The Silent City on itch.io" /></a>
+      <a href="https://github.com/princekr77/The-Silent-City-Echo-Run"><img src="https://img.shields.io/badge/Source_Code-071428?style=flat-square&logo=github&logoColor=white" alt="The Silent City GitHub Repository" /></a>
+    </td>
+    <td width="33%" valign="top">
+      <img src="assets/projects/legend-of-tretaya.png" width="100%" alt="Legend of Tretaya — Dark fantasy roguelike combat" />
+      <br /><br />
+      <strong>▶ Legend of Tretaya</strong>
+      <br /><br />
+      Hades-inspired roguelike action game with a dynamic boon system, intense melee and ability combat, and progression loops.
+      <br /><br />
+      <code>Unity</code> &middot; <code>C#</code> &middot; <code>PC</code>
+    </td>
+    <td width="33%" valign="top">
+      <img src="assets/projects/monster-hunter.png" width="100%" alt="Monster Hunter — Fantasy dragon battle" />
+      <br /><br />
+      <strong>▶ Monster Hunter</strong>
+      <br /><br />
+      3D action game featuring NavMesh-driven enemy AI with patrol, chase, and attack state machines and responsive combat.
+      <br /><br />
+      <code>Unity</code> &middot; <code>C#</code> &middot; <code>AI</code> &middot; <code>PC</code>
+    </td>
+  </tr>
 </table>
 
-I'm a Unity Game Developer with hands-on experience building 2D/3D action games and exploring AR/VR prototypes. I enjoy developing gameplay mechanics, player systems, enemy behaviours, animation state machines, physics-based interactions, and polished user experiences.
+---
+
+## 🏆 EXPERIENCE
+
+<img src="assets/backgrounds/experience.png" alt="Experience HUD Frame" width="100%" />
+
+### Akiyam Solutions Pvt. Ltd.
+**Unity Game Developer & Team Lead** &nbsp;|&nbsp; *March 2026 – September 2026*
+
+- Developed **Legend of Tretaya** using Unity.
+- Led and coordinated the development team, aligning tasks and supporting team members.
+- Contributed directly to gameplay systems, combat implementation, and project progression.
 
 ---
 
-## ⚔️ TECH ARSENAL
+## 🏅 ACHIEVEMENTS
 
-### Programming Languages
-![C Sharp](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+<img src="assets/backgrounds/achievements.png" alt="Achievements HUD Frame" width="100%" />
 
-### Game Engine & Core Systems
-![Unity](https://img.shields.io/badge/Unity_2D%2F3D-000000?style=flat-square&logo=unity&logoColor=white)
-![AR VR](https://img.shields.io/badge/AR%2FVR_Frameworks-5865F2?style=flat-square)
-![Physics](https://img.shields.io/badge/Physics_Simulation-147EFB?style=flat-square)
-![Animator](https://img.shields.io/badge/Animator_State_Machines-7B61FF?style=flat-square)
-![UI](https://img.shields.io/badge/UI%2FUX_Canvas-00A6A6?style=flat-square)
-![Scene Management](https://img.shields.io/badge/Scene_Management-44546A?style=flat-square)
+### Road Safety Hackathon 2025
+**Team Leader | National Level Participant** &nbsp;|&nbsp; *January – April 2025*
 
-### Design, Platforms & Development Tools
-![Dialogue Systems](https://img.shields.io/badge/Branching_Dialogue-6F42C1?style=flat-square)
-![Narrative](https://img.shields.io/badge/Narrative_Architecture-8A4FFF?style=flat-square)
-![Android](https://img.shields.io/badge/Android_APK-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white)
-![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+- Led the team in the National Level Road Safety Hackathon 2025.
+- Proposed an actionable solution to increase Foot Over Bridge (FOB) usage for safer pedestrian crossing.
 
 ---
 
-## 🏆 MISSIONS COMPLETED — FEATURED PROJECTS
+## 🧪 EXPERIMENTAL PROJECTS
 
-> Each project is presented separately so visitors can quickly understand what it is, what you built, and where it runs. Add genuine gameplay screenshots in the image placeholders when available.
+<img src="assets/backgrounds/experimental-projects.png" alt="Experimental Projects HUD Frame" width="100%" />
 
-### 01 · THE SILENT CITY
-**Story-Driven 3D Endless Runner | Android | February 2026**
-
-A story-driven 3D endless runner developed using Unity. The game features smooth lane-based movement, swipe controls, and a dynamic player-follow camera system.
-
-**Key contributions**
-- Developed lane-based player movement and swipe controls.
-- Implemented obstacle collision mechanics.
-- Built cinematic UI flow and scene management.
-- Worked on gameplay performance optimization for Android deployment.
-
-**Tech:** `Unity` `C#` `Android` `Cinemachine`
-
-[🎮 Play / View on itch.io](https://gamedevprince.itch.io/the-silent-city) · [💻 Source repository](https://github.com/princekr77/The-Silent-City-Echo-Run)
-
-<!-- Add a real gameplay screenshot at assets/silent-city.png, then uncomment:
-<img src="assets/silent-city.png" width="100%" alt="The Silent City gameplay screenshot" />
--->
-
----
-
-### 02 · MONSTER HUNTER
-**3D Action Game | PC — Windows, macOS & Linux | August 2025**
-
-A 3D action game focused on player combat, enemy AI behaviour, and immersive environment design. The project is being developed for PC gameplay.
-
-**Key contributions**
-- Developed the character controller and player attack system.
-- Implemented enemy AI behaviour.
-- Added collision-based gameplay interactions.
-- Focused on smooth PC gameplay and environment design.
-
-**Tech:** `Unity` `C#` `3D Gameplay` `Enemy AI` `Physics`
-
-<!-- Add a real gameplay screenshot at assets/monster-hunter.png, then uncomment:
-<img src="assets/monster-hunter.png" width="100%" alt="Monster Hunter gameplay screenshot" />
--->
-
----
-
-### 03 · SWORD WARRIOR
-**2D Melee Combat Game | Android | January 2025**
-
-A 2D melee combat game built with Unity, featuring sword attacks, enemy AI, and a player health system.
-
-**Key contributions**
-- Developed sword attack mechanics and enemy AI.
-- Implemented Animator state machines.
-- Built collision-based combat interactions.
-- Implemented a health system and optimized the game for Android.
-
-**Tech:** `Unity` `C#` `2D Physics` `Animator` `Android`
-
-<!-- Add a real gameplay screenshot at assets/sword-warrior.png, then uncomment:
-<img src="assets/sword-warrior.png" width="100%" alt="Sword Warrior gameplay screenshot" />
--->
-
----
-
-## 🧩 EXPERIENCE — TEAM QUEST
-
-### AKIYAM SOLUTIONS PVT. LTD.
-**Unity Game Developer & Team Lead**  
-*March 2026 – September 2026*
-
-Worked on **Legend of Tretaya**, contributing to multiple aspects of game development while also leading and coordinating the development team.
-
-**Responsibilities**
-- Contributed to game development using Unity.
-- Coordinated team activities and managed project requirements.
-- Assigned responsibilities and supported team members.
-- Collaborated on development through communication, coordination, and problem-solving to support project progress.
-
----
-
-## 🥇 ACHIEVEMENTS & EXTRACURRICULAR
-
-### ROAD SAFETY HACKATHON 2025
-**Team Leader | National-Level Participation**  
-*15 January 2025 – 7 April 2025*
-
-- Led a team participating in the Road Safety Hackathon 2025.
-- Proposed a solution to encourage greater use of Foot Over Bridges (FOBs) for safer pedestrian crossings.
-- Received a participation certificate.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/projects/vr-shape-puzzle.png" width="100%" alt="VR Shape Puzzle — VR headset prototype" />
+      <br /><br />
+      <strong>▶ VR Shape Puzzle</strong>
+      <br /><br />
+      Hand-tracking-based VR puzzle game built with the Meta XR SDK, exploring natural spatial interaction and object manipulation.
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/projects/triathlon.png" width="100%" alt="TRIATHLON: ENDURANCE — Swimming, cycling, and running" />
+      <br /><br />
+      <strong>▶ TRIATHLON: ENDURANCE</strong>
+      <br /><br />
+      3D sports game prototype featuring multi-stage swimming, cycling, and running gameplay mechanics.
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 🎓 EDUCATION
 
-**B.Tech — Computer Science**  
-*2024 – 2028*  
-CGPA: **7.2**
+<img src="assets/backgrounds/education.png" alt="Education HUD Frame" width="100%" />
 
-**Intermediate Examination — Science**  
-Percentage: **75.4%**
-
-**High School Examination**  
-Percentage: **83.66%**
+<table>
+  <tr>
+    <td width="38%" align="center" valign="middle">
+      <strong>B.Tech in Computer Science</strong><br />
+      2024–2028 &nbsp;|&nbsp; <strong>CGPA: 7.2</strong>
+    </td>
+    <td width="34%" align="center" valign="middle">
+      <strong>Intermediate Examination (Science)</strong><br />
+      <strong>75.4%</strong>
+    </td>
+    <td width="28%" align="center" valign="middle">
+      <strong>High School Examination</strong><br />
+      <strong>83.66%</strong>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🤝 LET'S CONNECT
-
-I'm interested in Unity Game Developer opportunities, internships, collaborative game projects, and connecting with other developers.
-
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-princekr77-181717?style=for-the-badge&logo=github)](https://github.com/princekr77)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Prince_Gupta-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/prince-gupta-b98189330/)
-[![Itch.io](https://img.shields.io/badge/Itch.io-My_Games-FA5C5C?style=for-the-badge&logo=itchdotio)](https://gamedevprince.itch.io/the-silent-city)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail)](mailto:princekr2927@gmail.com)
+<img src="assets/backgrounds/footer.png" alt="Portfolio Footer HUD Banner" width="100%" />
 
-### CRAFT · CODE · PLAY · REPEAT
+### `CRAFT • CODE • PLAY • REPEAT.`
 
-*Turning ideas into interactive experiences, one system at a time.*
+*Let's connect!*
+
+[![GitHub](https://img.shields.io/badge/GitHub-071428?style=for-the-badge&logo=github&logoColor=white)](https://github.com/princekr77)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prince-gupta-b98189330/)
+[![Itch.io](https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://gamedevprince.itch.io/the-silent-city)
+[![Email](https://img.shields.io/badge/Email-4F46E5?style=for-the-badge&logo=gmail&logoColor=white)](mailto:princekr2927@gmail.com)
 
 </div>
