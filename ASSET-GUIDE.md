@@ -1,6 +1,6 @@
 # Prince Kumar Gupta — GitHub Profile README Asset Guide
 
-This guide explains the repository layout and how to update or replace any image asset without editing the structure of `README.md`.
+This repository uses high-resolution `2x` HUD section cards (`assets/sections/*.png`) composited directly over your clean neon HUD background templates (`assets/backgrounds/*.png`) so all text, typography, glows, and icons render identically on GitHub without CSS overlay limitations.
 
 ## Repository Structure
 
@@ -9,7 +9,7 @@ princekr77/
 ├── README.md
 ├── ASSET-GUIDE.md
 └── assets/
-    ├── backgrounds/
+    ├── backgrounds/              # Clean blank HUD background templates
     │   ├── hero.png
     │   ├── player-profile.png
     │   ├── tech-arsenal.png
@@ -19,7 +19,17 @@ princekr77/
     │   ├── experimental-projects.png
     │   ├── education.png
     │   └── footer.png
-    ├── projects/
+    ├── sections/                 # Final 2x HUD cards (text + icons composited on backgrounds)
+    │   ├── hero.png
+    │   ├── player-profile.png
+    │   ├── tech-arsenal.png
+    │   ├── featured-projects.png
+    │   ├── experience.png
+    │   ├── achievements.png
+    │   ├── experimental-projects.png
+    │   ├── education.png
+    │   └── footer.png
+    ├── projects/                 # Independent, replaceable project thumbnails
     │   ├── silent-city.png
     │   ├── legend-of-tretaya.png
     │   ├── monster-hunter.png
@@ -32,23 +42,14 @@ princekr77/
         └── unity.svg
 ```
 
-## Replacing Project Screenshots
+## Replacing Project Screenshots or Text
 
-Each project card in `README.md` uses a relative path under `assets/projects/`. To replace a temporary image with a real gameplay capture, overwrite the matching file (keeping the same filename):
-
-- `assets/projects/silent-city.png` — *The Silent City: Echo Run*
-- `assets/projects/legend-of-tretaya.png` — *Legend of Tretaya*
-- `assets/projects/monster-hunter.png` — *Monster Hunter*
-- `assets/projects/vr-shape-puzzle.png` — *VR Shape Puzzle*
-- `assets/projects/triathlon.png` — *TRIATHLON: ENDURANCE*
-
-## Replacing Section Backgrounds or Avatar
-
-- **Avatar**: Replace `assets/icons/avatar.png` (recommended `360x360` PNG with transparent outer corners).
-- **Section Banners**: Replace any file inside `assets/backgrounds/` while preserving its wide HUD aspect ratio so it renders cleanly across desktop and mobile GitHub views.
+- Replace any image in `assets/projects/` with a genuine gameplay screenshot using the same filename, or update `assets/sections/*.png` when modifying card text.
+- All clickable links (GitHub, LinkedIn, itch.io, Email, and *The Silent City: Echo Run* repository/build) remain active directly in `README.md`.
+- The `<details>` block at the bottom of `README.md` keeps an accessible plain-Markdown copy of all portfolio details.
 
 ## Publishing to GitHub
 
 1. Create a public repository named `princekr77` (matching your GitHub username).
-2. Push `README.md`, `ASSET-GUIDE.md`, and the entire `assets/` folder to the `main` branch.
+2. Push `README.md`, `ASSET-GUIDE.md`, and the entire `assets/` folder to `main`.
 3. GitHub automatically renders `README.md` at `https://github.com/princekr77`.
